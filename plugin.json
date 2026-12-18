@@ -1,0 +1,17 @@
+{
+  "name": "ops-ubuntu-vps-hardening-baseline",
+  "displayName": "Gia cố bảo mật cơ bản Ubuntu VPS mới (SSH key, UFW, Fail2ban, unattended)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-ubuntu-vps-hardening-baseline",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Gia cố bảo mật cơ bản Ubuntu VPS mới (SSH key, UFW, Fail2ban, unattended) - thiết lập đường cơ sở bảo mật cho Ubuntu VPS mới khởi tạo: tạo tài khoản | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-ubuntu-vps-hardening-baseline cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-ubuntu-vps-hardening-baseline"
+  ]
+}
